@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<section>
+
+<div class="home">
+
+<h1>Welcome {{ user[1] }} 👋</h1>
+
+<p>You have successfully logged in.</p>
+
+<div class="cards">
+
+<div class="card">
+
+<ion-icon name="person-outline"></ion-icon>
+
+<h3>Profile</h3>
+
+<p>User Account</p>
+
+</div>
+
+<div class="card">
+
+<ion-icon name="shield-checkmark-outline"></ion-icon>
+
+<h3>Status</h3>
+
+<p>Authenticated</p>
+
+</div>
+
+<div class="card">
+
+<ion-icon name="calendar-outline"></ion-icon>
+
+<h3>Last Login</h3>
+
+<p>Today</p>
+
+</div>
+
+</div>
+
+<a href="/logout">
+    <button class="btn">Logout</button>
+</a>
+</a>
+
+</div>
+
+</section>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
